@@ -1,0 +1,27 @@
+# ============================================
+# DiaWise-AI: Dependencies
+# ============================================
+
+# Core Data Science
+numpy>=1.24.0
+pandas>=2.0.0
+scipy>=1.11.0
+
+# Machine Learning
+scikit-learn>=1.3.0
+xgboost>=2.0.0
+joblib>=1.3.0
+
+# Explainable AI
+shap>=0.43.0
+
+# Visualization
+plotly>=5.18.0
+matplotlib>=3.8.0
+seaborn>=0.13.0
+
+# Dashboard
+streamlit>=1.30.0
+
+
+
